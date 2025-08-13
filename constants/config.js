@@ -1,0 +1,101 @@
+export const API_CONFIG = {
+  GEMINI_API_URL: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent',
+  REQUEST_TIMEOUT: 30000, // 30 seconds
+  MAX_RETRIES: 3,
+  RETRY_DELAY: 1000, // 1 second base delay
+};
+export const UI_CONFIG = {
+  COLORS: {
+    PRIMARY: '#007AFF',
+    PRIMARY_LIGHT: '#4DA3FF',
+    PRIMARY_DARK: '#0056CC',
+    SECONDARY: '#5856D6',
+    SECONDARY_LIGHT: '#7B7AE8',
+    SUCCESS: '#34C759',
+    SUCCESS_LIGHT: '#5DD87A',
+    WARNING: '#FF9500',
+    WARNING_LIGHT: '#FFB340',
+    ERROR: '#FF3B30',
+    ERROR_LIGHT: '#FF6B60',
+    BACKGROUND: '#F2F2F7',
+    BACKGROUND_SECONDARY: '#E5E5EA',
+    SURFACE: '#FFFFFF',
+    SURFACE_SECONDARY: '#F8F8F8',
+    TEXT_PRIMARY: '#000000',
+    TEXT_SECONDARY: '#8E8E93',
+    TEXT_TERTIARY: '#C7C7CC',
+    BORDER: '#C6C6C8',
+    BORDER_LIGHT: '#E5E5EA',
+    SHADOW: '#000000',
+    OVERLAY: 'rgba(0, 0, 0, 0.5)',
+  },
+  SPACING: {
+    XS: 4,
+    SM: 8,
+    MD: 16,
+    LG: 24,
+    XL: 32,
+    XXL: 48,
+  },
+  BORDER_RADIUS: {
+    XS: 4,
+    SM: 8,
+    MD: 12,
+    LG: 16,
+    XL: 20,
+    ROUND: 50,
+  },
+  FONT_SIZES: {
+    XS: 12,
+    SM: 14,
+    MD: 16,
+    LG: 18,
+    XL: 24,
+    XXL: 32,
+  },
+  FONT_WEIGHTS: {
+    LIGHT: '300',
+    REGULAR: '400',
+    MEDIUM: '500',
+    SEMIBOLD: '600',
+    BOLD: '700',
+    HEAVY: '800',
+  },
+  LINE_HEIGHTS: {
+    TIGHT: 1.2,
+    NORMAL: 1.4,
+    RELAXED: 1.6,
+    LOOSE: 1.8,
+  },
+  SHADOWS: {
+    SMALL: {
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 1 },
+      shadowOpacity: 0.1,
+      shadowRadius: 2,
+      elevation: 2,
+    },
+    MEDIUM: {
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 3 },
+      shadowOpacity: 0.15,
+      shadowRadius: 6,
+      elevation: 4,
+    },
+    LARGE: {
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 6 },
+      shadowOpacity: 0.2,
+      shadowRadius: 12,
+      elevation: 8,
+    },
+  },
+  OPACITY: {
+    DISABLED: 0.6,
+    OVERLAY: 0.8,
+    SUBTLE: 0.4,
+  },
+};
+export const DEFAULT_IMAGES = {
+  PRODUCT_PLACEHOLDER: 'https://picsum.photos/200',
+};
